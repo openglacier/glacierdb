@@ -14,7 +14,7 @@
 
 <p align="center">
 
-![Version](https://img.shields.io/badge/version-2.0.5-blue)
+![Version](https://img.shields.io/badge/version-2.0.11-blue)
 [![Build](https://github.com/openglacier/glacierdb/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/openglacier/glacierdb/actions/workflows/build.yml)
 [![Tests](https://github.com/openglacier/glacierdb/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/openglacier/glacierdb/actions/workflows/tests.yml)
 [![Clippy](https://github.com/openglacier/glacierdb/actions/workflows/clippy.yml/badge.svg?branch=main)](https://github.com/openglacier/glacierdb/actions/workflows/clippy.yml)
@@ -2181,7 +2181,7 @@ Important variables include:
 | `OGD_LOCAL_BIND`             | Optional local bind address      |
 | `OGD_STORAGE`                | `memory` or `glacier`            |
 | `OGD_STORAGE_PATH`           | Glacier store path               |
-| `OGD_MEMORY_LIMIT`           | Process memory limit             |
+| `OGD_MEMORY_LIMIT`           | Process memory limit; unset, the control group limit or 3/4 of the machine memory; `unlimited` for none |
 | `OGD_READ_TIMEOUT_MS`        | Read timeout                     |
 | `OGD_WRITE_TIMEOUT_MS`       | Write timeout                    |
 | `OGD_NODE_CAPABILITIES`      | Enabled service capabilities     |
@@ -2195,6 +2195,9 @@ Important variables include:
 | `OGD_HEARTBEAT_ENABLED`      | Enable heartbeat                 |
 | `OGD_HEARTBEAT_INTERVAL_MS`  | Heartbeat interval               |
 | `OGD_DEBUG_QUERY`            | Query debugging                  |
+| `OGD_DEBUG`                  | Debug topics on stderr; `query.trace`: each query in clear |
+| `OGD_ACTIVITY`               | `off`, `summary` or `all`: what the node serves, in `_activity` |
+| `OGD_ACTIVITY_KEEP`          | Days an `_activity` row, and the past of the system collections, is kept (30) |
 | `OGD_IMPORT_METRICS`         | Import worker metrics            |
 
 Typical glacierdb defaults:

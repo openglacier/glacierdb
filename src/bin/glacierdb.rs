@@ -64,7 +64,7 @@ fn main() -> std::process::ExitCode {
             return std::process::ExitCode::from(2);
         }
     }
-    // The native data worker, started by the Core for data.import (the default when compiled; OG_DATA_WORKER=python for the Python one): a process of its own.
+    // The data worker, started by the Core for data.import: a process of its own.
     #[cfg(feature = "native-import")]
     if std::env::args().nth(1).as_deref() == Some("data-worker") {
         limit_data_worker();
