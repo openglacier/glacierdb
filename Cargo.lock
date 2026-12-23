@@ -595,7 +595,7 @@ dependencies = [
 
 [[package]]
 name = "glacierdb"
-version = "2.0.11"
+version = "2.0.12"
 dependencies = [
  "openglacier-core",
 ]
@@ -945,9 +945,9 @@ checksum = "9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50"
 
 [[package]]
 name = "openglacier-core"
-version = "2.0.11"
+version = "2.0.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "afc0be1e136808a19d2417cfc11001af6e7be081ac20582dadb0a81b91182f12"
+checksum = "8c2c3b9f9fe07867a1cbf243d44ad5a24757ecd9465bc1b3a25d9b2e72b0b07c"
 dependencies = [
  "argon2",
  "calamine",
